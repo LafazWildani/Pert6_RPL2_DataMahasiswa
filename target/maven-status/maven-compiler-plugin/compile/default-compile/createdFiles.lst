@@ -1,0 +1,7 @@
+com\mycompany\pert6_51422090\controller\MahasiswaController.class
+com\mycompany\pert6_51422090\model\ModelMahasiswa.class
+com\mycompany\pert6_51422090\service\MahasiswaService.class
+com\mycompany\pert6_51422090\MahasiswaApp.class
+com\mycompany\pert6_51422090\repository\MahasiswaRepository.class
+com\mycompany\pert6_51422090\model\ModelTabelMahasiswa.class
+com\mycompany\pert6_51422090\view\MahasiswaView.class
